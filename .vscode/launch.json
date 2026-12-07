@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "AssignmentTwo",
+      "request": "launch",
+      "mainClass": "AssignmentTwo",
+      "projectName": "A2-yuzhu.jia_cb030dee"
+    },
+    {
+      "type": "java",
+      "name": "AssignmentTwo",
+      "request": "launch",
+      "mainClass": "AssignmentTwo",
+      "projectName": "A2-yuzhu.jia_da2129c6"
+    },
+    {
+      "type": "java",
+      "name": "Run AssignmentTwo",
+      "request": "launch",
+      "mainClass": "AssignmentTwo",
+      "projectName": "A2-yuzhu.jia",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

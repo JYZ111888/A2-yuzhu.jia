@@ -1,0 +1,16 @@
+{
+  "java.jdt.ls.java.home": "D:\\",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-17",
+      "path": "D:\\",
+      "default": true
+    }
+  ],
+  "java.project.sourcePaths": [
+    "src"
+  ],
+  "java.project.outputPath": "out",
+  "java.compile.nullAnalysis.mode": "disabled",
+  "files.encoding": "utf8"
+}
